@@ -1,0 +1,11 @@
+# Streamlit 主题配置：Steam 深蓝配色
+# 放在 .streamlit/config.toml，streamlit run 时会自动读取
+[theme]
+base = "dark"
+primaryColor = "#66c0f4"
+backgroundColor = "#1b2838"
+secondaryBackgroundColor = "#2a475e"
+textColor = "#c7d5e0"
+
+[browser]
+gatherUsageStats = false
